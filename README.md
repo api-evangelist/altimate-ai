@@ -72,7 +72,7 @@ Altimate AI is an agentic data engineering platform that gives data teams AI "Da
 
 Everything profiled for Altimate AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/altimate-ai/](https://apis.io/providers/altimate-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (123)
+### APIs (127)
 
 - [Altimate AI ACCOUNT_COSTS API](https://apis.io/apis/altimate-ai/altimate-ai-account-costs-api/) — The ACCOUNT_COSTS API from Altimate AI — 4 operation(s) for account_costs.
 - [Altimate AI Ade Bench API](https://apis.io/apis/altimate-ai/altimate-ai-ade-bench-api/) — The ade-bench API from Altimate AI — 7 operation(s) for ade-bench.
@@ -84,7 +84,6 @@ Everything profiled for Altimate AI is published on APIs.io rather than in this 
 - [Altimate AI AUDIT_TRAIL API](https://apis.io/apis/altimate-ai/altimate-ai-audit-trail-api/) — The AUDIT_TRAIL API from Altimate AI — 2 operation(s) for audit_trail.
 - [Altimate AI AUTH API](https://apis.io/apis/altimate-ai/altimate-ai-auth-api/) — The AUTH API from Altimate AI — 11 operation(s) for auth.
 - [Altimate AI Auth Health API](https://apis.io/apis/altimate-ai/altimate-ai-auth-health-api/) — The Auth Health API from Altimate AI — 1 operation(s) for auth health.
-- [Altimate AI AZURE_DATABRICKS_CONNECTIONS API](https://apis.io/apis/altimate-ai/altimate-ai-azure-databricks-connections-api/) — The AZURE_DATABRICKS_CONNECTIONS API from Altimate AI — 2 operation(s) for azure_databricks_connections.
 - [Altimate AI Business Intelligence API](https://apis.io/apis/altimate-ai/altimate-ai-business-intelligence-api/) — The Business Intelligence API from Altimate AI — 15 operation(s) for business intelligence.
 - [Altimate AI Clickhouse Rbac API](https://apis.io/apis/altimate-ai/altimate-ai-clickhouse-rbac-api/) — The clickhouse-rbac API from Altimate AI — 1 operation(s) for clickhouse-rbac.
 - [Altimate AI COACH API](https://apis.io/apis/altimate-ai/altimate-ai-coach-api/) — The COACH API from Altimate AI — 3 operation(s) for coach.
@@ -99,7 +98,6 @@ Everything profiled for Altimate AI is published on APIs.io rather than in this 
 - [Altimate AI Dashboards API](https://apis.io/apis/altimate-ai/altimate-ai-dashboards-api/) — The Dashboards API from Altimate AI — 17 operation(s) for dashboards.
 - [Altimate AI DATA_AVAILABILITY API](https://apis.io/apis/altimate-ai/altimate-ai-data-availability-api/) — The DATA_AVAILABILITY API from Altimate AI — 1 operation(s) for data_availability.
 - [Altimate AI Databricks Access Rules API](https://apis.io/apis/altimate-ai/altimate-ai-databricks-access-rules-api/) — The Databricks Access Rules API from Altimate AI — 1 operation(s) for databricks access rules.
-- [Altimate AI Databricks AI/ML Services API](https://apis.io/apis/altimate-ai/altimate-ai-databricks-ai-ml-services-api/) — The Databricks AI/ML Services API from Altimate AI — 8 operation(s) for databricks ai/ml services.
 - [Altimate AI Databricks AI Studio API](https://apis.io/apis/altimate-ai/altimate-ai-databricks-ai-studio-api/) — The Databricks AI Studio API from Altimate AI — 1 operation(s) for databricks ai studio.
 - [Altimate AI DATABRICKS API](https://apis.io/apis/altimate-ai/altimate-ai-databricks-api/) — The DATABRICKS API from Altimate AI — 139 operation(s) for databricks.
 - [Altimate AI Databricks Clusters API](https://apis.io/apis/altimate-ai/altimate-ai-databricks-clusters-api/) — The Databricks Clusters API from Altimate AI — 15 operation(s) for databricks clusters.
@@ -110,7 +108,6 @@ Everything profiled for Altimate AI is published on APIs.io rather than in this 
 - [Altimate AI Databricks Opportunities API](https://apis.io/apis/altimate-ai/altimate-ai-databricks-opportunities-api/) — The Databricks Opportunities API from Altimate AI — 9 operation(s) for databricks opportunities.
 - [Altimate AI Databricks Queries API](https://apis.io/apis/altimate-ai/altimate-ai-databricks-queries-api/) — The Databricks Queries API from Altimate AI — 18 operation(s) for databricks queries.
 - [Altimate AI Databricks Savings API](https://apis.io/apis/altimate-ai/altimate-ai-databricks-savings-api/) — The Databricks Savings API from Altimate AI — 5 operation(s) for databricks savings.
-- [Altimate AI Databricks Spark API](https://apis.io/apis/altimate-ai/altimate-ai-databricks-spark-api/) — The Databricks Spark API from Altimate AI — 6 operation(s) for databricks spark.
 - [Altimate AI Databricks Users API](https://apis.io/apis/altimate-ai/altimate-ai-databricks-users-api/) — The Databricks Users API from Altimate AI — 8 operation(s) for databricks users.
 - [Altimate AI Databricks Warehouses API](https://apis.io/apis/altimate-ai/altimate-ai-databricks-warehouses-api/) — The Databricks Warehouses API from Altimate AI — 14 operation(s) for databricks warehouses.
 - [Altimate AI Datamate Integrations API](https://apis.io/apis/altimate-ai/altimate-ai-datamate-integrations-api/) — The Datamate Integrations API from Altimate AI — 3 operation(s) for datamate integrations.
@@ -129,7 +126,6 @@ Everything profiled for Altimate AI is published on APIs.io rather than in this 
 - [Altimate AI DEMO API](https://apis.io/apis/altimate-ai/altimate-ai-demo-api/) — The DEMO API from Altimate AI — 2 operation(s) for demo.
 - [Altimate AI Embeddings API](https://apis.io/apis/altimate-ai/altimate-ai-embeddings-api/) — The Embeddings API from Altimate AI — 1 operation(s) for embeddings.
 - [Altimate AI ENTITY_DETECTION API](https://apis.io/apis/altimate-ai/altimate-ai-entity-detection-api/) — The ENTITY_DETECTION API from Altimate AI — 1 operation(s) for entity_detection.
-- [Altimate AI EVALS API](https://apis.io/apis/altimate-ai/altimate-ai-evals-api/) — The EVALS API from Altimate AI — 18 operation(s) for evals.
 - [Altimate AI EVENTS API](https://apis.io/apis/altimate-ai/altimate-ai-events-api/) — The EVENTS API from Altimate AI — 9 operation(s) for events.
 - [Altimate AI EXPERIMENTATION API](https://apis.io/apis/altimate-ai/altimate-ai-experimentation-api/) — The EXPERIMENTATION API from Altimate AI — 5 operation(s) for experimentation.
 - [Altimate AI EXTERNAL API](https://apis.io/apis/altimate-ai/altimate-ai-external-api/) — The EXTERNAL API from Altimate AI — 2 operation(s) for external.
@@ -145,7 +141,6 @@ Everything profiled for Altimate AI is published on APIs.io rather than in this 
 - [Altimate AI Lineage API](https://apis.io/apis/altimate-ai/altimate-ai-lineage-api/) — The Lineage API from Altimate AI — 13 operation(s) for lineage.
 - [Altimate AI MASK API](https://apis.io/apis/altimate-ai/altimate-ai-mask-api/) — The MASK API from Altimate AI — 1 operation(s) for mask.
 - [Altimate AI MEMORY API](https://apis.io/apis/altimate-ai/altimate-ai-memory-api/) — The MEMORY API from Altimate AI — 6 operation(s) for memory.
-- [Altimate AI METABASE API](https://apis.io/apis/altimate-ai/altimate-ai-metabase-api/) — The METABASE API from Altimate AI — 6 operation(s) for metabase.
 - [Altimate AI METRICS API](https://apis.io/apis/altimate-ai/altimate-ai-metrics-api/) — The METRICS API from Altimate AI — 1 operation(s) for metrics.
 - [Altimate AI Models API](https://apis.io/apis/altimate-ai/altimate-ai-models-api/) — The Models API from Altimate AI — 1 operation(s) for models.
 - [Altimate AI NEWSLETTER API](https://apis.io/apis/altimate-ai/altimate-ai-newsletter-api/) — The NEWSLETTER API from Altimate AI — 1 operation(s) for newsletter.
@@ -170,13 +165,11 @@ Everything profiled for Altimate AI is published on APIs.io rather than in this 
 - [Altimate AI REGISTRY API](https://apis.io/apis/altimate-ai/altimate-ai-registry-api/) — The REGISTRY API from Altimate AI — 4 operation(s) for registry.
 - [Altimate AI RESOURCES API](https://apis.io/apis/altimate-ai/altimate-ai-resources-api/) — The RESOURCES API from Altimate AI — 2 operation(s) for resources.
 - [Altimate AI SCHEDULER API](https://apis.io/apis/altimate-ai/altimate-ai-scheduler-api/) — The SCHEDULER API from Altimate AI — 2 operation(s) for scheduler.
-- [Altimate AI SCHEDULES API](https://apis.io/apis/altimate-ai/altimate-ai-schedules-api/) — The SCHEDULES API from Altimate AI — 12 operation(s) for schedules.
 - [Altimate AI SDK API](https://apis.io/apis/altimate-ai/altimate-ai-sdk-api/) — The SDK API from Altimate AI — 3 operation(s) for sdk.
 - [Altimate AI Semantic Metrics API](https://apis.io/apis/altimate-ai/altimate-ai-semantic-metrics-api/) — The Semantic Metrics API from Altimate AI — 3 operation(s) for semantic metrics.
 - [Altimate AI SHARE API](https://apis.io/apis/altimate-ai/altimate-ai-share-api/) — The SHARE API from Altimate AI — 10 operation(s) for share.
 - [Altimate AI SMART_CONTRACTS API](https://apis.io/apis/altimate-ai/altimate-ai-smart-contracts-api/) — The SMART_CONTRACTS API from Altimate AI — 1 operation(s) for smart_contracts.
 - [Altimate AI SSO Group Mappings API](https://apis.io/apis/altimate-ai/altimate-ai-sso-group-mappings-api/) — The SSO Group Mappings API from Altimate AI — 9 operation(s) for sso group mappings.
-- [Altimate AI SUBSCRIPTIONS API](https://apis.io/apis/altimate-ai/altimate-ai-subscriptions-api/) — The SUBSCRIPTIONS API from Altimate AI — 10 operation(s) for subscriptions.
 - [Altimate AI SUMMARY API](https://apis.io/apis/altimate-ai/altimate-ai-summary-api/) — The SUMMARY API from Altimate AI — 6 operation(s) for summary.
 - [Altimate AI SUMMARY_V2 API](https://apis.io/apis/altimate-ai/altimate-ai-summary-v2-api/) — The SUMMARY_V2 API from Altimate AI — 31 operation(s) for summary_v2.
 - [Altimate AI SUPERTOKENS API](https://apis.io/apis/altimate-ai/altimate-ai-supertokens-api/) — The SUPERTOKENS API from Altimate AI — 7 operation(s) for supertokens.
@@ -195,6 +188,17 @@ Everything profiled for Altimate AI is published on APIs.io rather than in this 
 - [Altimate AI WORKFLOW_AGENT API](https://apis.io/apis/altimate-ai/altimate-ai-workflow-agent-api/) — The WORKFLOW_AGENT API from Altimate AI — 8 operation(s) for workflow_agent.
 - [Altimate AI WORKFLOW_DASHBOARD API](https://apis.io/apis/altimate-ai/altimate-ai-workflow-dashboard-api/) — The WORKFLOW_DASHBOARD API from Altimate AI — 16 operation(s) for workflow_dashboard.
 - [Altimate AI WORKLOAD API](https://apis.io/apis/altimate-ai/altimate-ai-workload-api/) — The WORKLOAD API from Altimate AI — 2 operation(s) for workload.
+- [Altimate AI APPS V2 API](https://apis.io/apis/altimate-ai/altimate-ai-apps-v2-api/) — The APPS_V2 API from Altimate AI — 14 operation(s) for apps_v2.
+- [Altimate AI COMPUTE POOLS V2 API](https://apis.io/apis/altimate-ai/altimate-ai-compute-pools-v2-api/) — The COMPUTE_POOLS_V2 API from Altimate AI — 1 operation(s) for compute_pools_v2.
+- [Altimate AI CONNECTION EDIT API](https://apis.io/apis/altimate-ai/altimate-ai-connection-edit-api/) — The CONNECTION_EDIT API from Altimate AI — 2 operation(s) for connection_edit.
+- [Altimate AI Datamate Project Bindings API](https://apis.io/apis/altimate-ai/altimate-ai-datamateprojectbindings-api/) — The DatamateProjectBindings API from Altimate AI — 4 operation(s) for datamateprojectbindings.
+- [Altimate AI FRESHNESS API](https://apis.io/apis/altimate-ai/altimate-ai-freshness-api/) — The FRESHNESS API from Altimate AI — 2 operation(s) for freshness.
+- [Altimate AI INTERNAL FEATURE FLAGS API](https://apis.io/apis/altimate-ai/altimate-ai-internal-feature-flags-api/) — The INTERNAL_FEATURE_FLAGS API from Altimate AI — 3 operation(s) for internal_feature_flags.
+- [Altimate AI INTERNAL PROMPT LIBRARY API](https://apis.io/apis/altimate-ai/altimate-ai-internal-prompt-library-api/) — The INTERNAL_PROMPT_LIBRARY API from Altimate AI — 2 operation(s) for internal_prompt_library.
+- [Altimate AI INTERNAL RUNTIME CONFIG API](https://apis.io/apis/altimate-ai/altimate-ai-internal-runtime-config-api/) — The INTERNAL_RUNTIME_CONFIG API from Altimate AI — 4 operation(s) for internal_runtime_config.
+- [Altimate AI LEARNED LESSONS API](https://apis.io/apis/altimate-ai/altimate-ai-learned-lessons-api/) — The LEARNED_LESSONS API from Altimate AI — 11 operation(s) for learned_lessons.
+- [Altimate AI SKILLS API](https://apis.io/apis/altimate-ai/altimate-ai-skills-api/) — The SKILLS API from Altimate AI — 7 operation(s) for skills.
+- [Altimate AI SPACES API](https://apis.io/apis/altimate-ai/altimate-ai-spaces-api/) — The SPACES API from Altimate AI — 6 operation(s) for spaces.
 - [Altimate AI Chat Completions API](https://apis.io/apis/altimate-ai/altimate-ai-chat-completions-api/) — The Chat Completions API from Altimate AI — 1 operation(s) for chat completions.
 - [Altimate AI Datastore API](https://apis.io/apis/altimate-ai/altimate-ai-datastore-api/) — The Datastore API from Altimate AI — 9 operation(s) for datastore.
 
@@ -212,7 +216,44 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Altimate Ai Agentic Access](https://apis.io/agentic-access/altimate-ai/altimate-ai-agentic-access/)
+- [Altimate AI Agentic Access](https://apis.io/agentic-access/altimate-ai/altimate-ai-agentic-access/)
+
+#### JSON Schema (173)
+
+The data models the API reads and writes.
+
+- [AccessRuleOptionsResponse](https://apis.io/schemas/altimate-ai/altimate-ai-access-rule-options-response/)
+- [ActiveContractsResponse](https://apis.io/schemas/altimate-ai/altimate-ai-active-contracts-response/)
+- [AIServiceBreakdownResponse](https://apis.io/schemas/altimate-ai/altimate-ai-aiservice-breakdown-response/)
+- [AIServiceGraphResponse](https://apis.io/schemas/altimate-ai/altimate-ai-aiservice-graph-response/)
+- [AIServiceUsageResponse](https://apis.io/schemas/altimate-ai/altimate-ai-aiservice-usage-response/)
+- [ContractFetchResponse](https://apis.io/schemas/altimate-ai/altimate-ai-app-schemas-contracts-contract-fetch-response/)
+- [PlansResponse](https://apis.io/schemas/altimate-ai/altimate-ai-app-schemas-credits-plans-response/)
+- [OversizedClustersResponse](https://apis.io/schemas/altimate-ai/altimate-ai-app-schemas-databricks-opportunities-oversized-clusters-response/)
+- [ServerlessCandidatesResponse](https://apis.io/schemas/altimate-ai/altimate-ai-app-schemas-databricks-opportunities-serverless-candidates-response/)
+- [QuerySqlLineageResponse](https://apis.io/schemas/altimate-ai/altimate-ai-app-schemas-databricks-query-query-sql-lineage-response/)
+- [AssistedSavingsResponse](https://apis.io/schemas/altimate-ai/altimate-ai-app-schemas-databricks-savings-assisted-savings-response/)
+- [AuditTrailBatchPayload](https://apis.io/schemas/altimate-ai/altimate-ai-audit-trail-batch-payload/)
+- [AutoTuneHistoryResponse](https://apis.io/schemas/altimate-ai/altimate-ai-auto-tune-history-response/)
+- [AutoTuneStatusResponse](https://apis.io/schemas/altimate-ai/altimate-ai-auto-tune-status-response/)
+- [AutonomousSavingsResponse](https://apis.io/schemas/altimate-ai/altimate-ai-autonomous-savings-response/)
+- [BIDashboardItem](https://apis.io/schemas/altimate-ai/altimate-ai-bidashboard-item/)
+- [BIUserReportItem](https://apis.io/schemas/altimate-ai/altimate-ai-biuser-report-item/)
+- [CacheOverviewResponse](https://apis.io/schemas/altimate-ai/altimate-ai-cache-overview-response/)
+- [ChatRequest](https://apis.io/schemas/altimate-ai/altimate-ai-chat-request/)
+- [CloudCostProjectionRow](https://apis.io/schemas/altimate-ai/altimate-ai-cloud-cost-projection-row/)
+- [ClusterAutoTuneToggleRequest](https://apis.io/schemas/altimate-ai/altimate-ai-cluster-auto-tune-toggle-request/)
+- [ClusterCostResponse](https://apis.io/schemas/altimate-ai/altimate-ai-cluster-cost-response/)
+- [ClusterDetail](https://apis.io/schemas/altimate-ai/altimate-ai-cluster-detail/)
+- [ClustersCostTrendsResponse](https://apis.io/schemas/altimate-ai/altimate-ai-clusters-cost-trends-response/)
+- [CompanyCreateIn](https://apis.io/schemas/altimate-ai/altimate-ai-company-create-in/)
+- …and 148 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Altimate Ai Context](https://apis.io/jsonld/altimate-ai/altimate-ai-context/)
 
 #### Collections (123)
 
@@ -249,28 +290,40 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Altimate Ai Openapi Overlay](https://apis.io/overlays/altimate-ai/altimate-ai-openapi-overlay/)
+- [Altimate AI Openapi Overlay](https://apis.io/overlays/altimate-ai/altimate-ai-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Altimate AI API Rules](https://apis.io/rules/altimate-ai/altimate-ai-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Altimate Ai Authentication](https://apis.io/security/altimate-ai/altimate-ai-authentication/)
-- [Altimate Ai Domain Security](https://apis.io/security/altimate-ai/altimate-ai-domain-security/)
-- [Altimate Ai Trust Center](https://apis.io/security/altimate-ai/altimate-ai-trust-center/)
+- [Altimate AI Authentication](https://apis.io/security/altimate-ai/altimate-ai-authentication/)
+- [Altimate AI Domain Security](https://apis.io/security/altimate-ai/altimate-ai-domain-security/)
+- [Altimate AI Trust Center](https://apis.io/security/altimate-ai/altimate-ai-trust-center/)
 
 #### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Altimate Ai Plans Pricing](https://apis.io/plans/altimate-ai/altimate-ai-plans-pricing/)
-- [Altimate Ai Price Estimates](https://apis.io/plans/altimate-ai/altimate-ai-price-estimates/)
+- [Altimate AI Plans Pricing](https://apis.io/plans/altimate-ai/altimate-ai-plans-pricing/)
+- [Altimate AI Price Estimates](https://apis.io/plans/altimate-ai/altimate-ai-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Altimate Ai Rate Limits](https://apis.io/rate-limits/altimate-ai/altimate-ai-rate-limits/)
+- [Altimate AI Rate Limits](https://apis.io/rate-limits/altimate-ai/altimate-ai-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Altimate AI Finops](https://apis.io/finops/altimate-ai/altimate-ai-finops/)
 
 ## Where to find this API
 
@@ -284,6 +337,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Sign up](https://app.myaltimate.com/register)
 - [Support](https://www.altimate.ai/support)
 - [Blog](https://altimate.ai/blog)
+- [Security](https://altimate.ai/security)
 - [Terms of service](https://altimate.ai/terms)
 - [Privacy policy](https://altimate.ai/privacy)
 - [GitHub](https://github.com/AltimateAI)
