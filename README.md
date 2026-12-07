@@ -72,7 +72,7 @@ Altimate AI is an agentic data engineering platform that gives data teams AI "Da
 
 Everything profiled for Altimate AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/altimate-ai/](https://apis.io/providers/altimate-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (127)
+### APIs (154)
 
 - [Altimate AI ACCOUNT_COSTS API](https://apis.io/apis/altimate-ai/altimate-ai-account-costs-api/) — The ACCOUNT_COSTS API from Altimate AI — 4 operation(s) for account_costs.
 - [Altimate AI Ade Bench API](https://apis.io/apis/altimate-ai/altimate-ai-ade-bench-api/) — The ade-bench API from Altimate AI — 7 operation(s) for ade-bench.
@@ -199,12 +199,45 @@ Everything profiled for Altimate AI is published on APIs.io rather than in this 
 - [Altimate AI LEARNED LESSONS API](https://apis.io/apis/altimate-ai/altimate-ai-learned-lessons-api/) — The LEARNED_LESSONS API from Altimate AI — 11 operation(s) for learned_lessons.
 - [Altimate AI SKILLS API](https://apis.io/apis/altimate-ai/altimate-ai-skills-api/) — The SKILLS API from Altimate AI — 7 operation(s) for skills.
 - [Altimate AI SPACES API](https://apis.io/apis/altimate-ai/altimate-ai-spaces-api/) — The SPACES API from Altimate AI — 6 operation(s) for spaces.
-- [Altimate AI Chat Completions API](https://apis.io/apis/altimate-ai/altimate-ai-chat-completions-api/) — The Chat Completions API from Altimate AI — 1 operation(s) for chat completions.
-- [Altimate AI Datastore API](https://apis.io/apis/altimate-ai/altimate-ai-datastore-api/) — The Datastore API from Altimate AI — 9 operation(s) for datastore.
+- [Altimate AI Commands API](https://apis.io/apis/altimate-ai/altimate-ai-commands-api/) — Experimental command routes.
+- [Altimate AI Config API](https://apis.io/apis/altimate-ai/altimate-ai-config-api/) — Experimental HttpApi config routes.
+- [Altimate AI Control API](https://apis.io/apis/altimate-ai/altimate-ai-control-api/) — Control plane routes.
+- [Altimate AI Control Plane API](https://apis.io/apis/altimate-ai/altimate-ai-controlplane-api/) — Control-plane orchestration routes.
+- [Altimate AI Event API](https://apis.io/apis/altimate-ai/altimate-ai-event-api/) — Instance event stream route.
+- [Altimate AI Experimental API](https://apis.io/apis/altimate-ai/altimate-ai-experimental-api/) — Experimental HttpApi read-only routes.
+- [Altimate AI File API](https://apis.io/apis/altimate-ai/altimate-ai-file-api/) — Experimental HttpApi file routes.
+- [Altimate AI Filesystem API](https://apis.io/apis/altimate-ai/altimate-ai-filesystem-api/) — Experimental location-scoped filesystem routes.
+- [Altimate AI Global API](https://apis.io/apis/altimate-ai/altimate-ai-global-api/) — Global server routes.
+- [Altimate AI Instance API](https://apis.io/apis/altimate-ai/altimate-ai-instance-api/) — Experimental HttpApi instance read routes.
+- [Altimate AI Integrations API](https://apis.io/apis/altimate-ai/altimate-ai-integrations-api/) — Integration discovery and authentication routes.
+- [Altimate AI MCP API](https://apis.io/apis/altimate-ai/altimate-ai-mcp-api/) — Experimental HttpApi MCP routes.
+- [Altimate AI Messages API](https://apis.io/apis/altimate-ai/altimate-ai-messages-api/) — Experimental message routes.
+- [Altimate AI opencode HttpApi API](https://apis.io/apis/altimate-ai/altimate-ai-opencode-httpapi-api/) — Experimental HttpApi surface for selected instance routes.
+- [Altimate AI Permissions API](https://apis.io/apis/altimate-ai/altimate-ai-permissions-api/) — Experimental permission routes.
+- [Altimate AI Project API](https://apis.io/apis/altimate-ai/altimate-ai-project-api/) — Experimental HttpApi project routes.
+- [Altimate AI Project Copy API](https://apis.io/apis/altimate-ai/altimate-ai-projectcopy-api/) — Project copy management routes.
+- [Altimate AI Provider API](https://apis.io/apis/altimate-ai/altimate-ai-provider-api/) — Experimental HttpApi provider routes.
+- [Altimate AI Providers API](https://apis.io/apis/altimate-ai/altimate-ai-providers-api/) — Experimental provider routes.
+- [Altimate AI Pty API](https://apis.io/apis/altimate-ai/altimate-ai-pty-api/) — PTY websocket route.
+- [Altimate AI Question API](https://apis.io/apis/altimate-ai/altimate-ai-question-api/) — Question routes.
+- [Altimate AI Reference API](https://apis.io/apis/altimate-ai/altimate-ai-reference-api/) — Location-scoped project references.
+- [Altimate AI Session API](https://apis.io/apis/altimate-ai/altimate-ai-session-api/) — Experimental HttpApi session routes.
+- [Altimate AI session questions API](https://apis.io/apis/altimate-ai/altimate-ai-session-questions-api/) — Experimental session question routes.
+- [Altimate AI Sessions API](https://apis.io/apis/altimate-ai/altimate-ai-sessions-api/) — Experimental session routes.
+- [Altimate AI Tui API](https://apis.io/apis/altimate-ai/altimate-ai-tui-api/) — Experimental HttpApi TUI routes.
+- [Altimate AI Workspace API](https://apis.io/apis/altimate-ai/altimate-ai-workspace-api/) — Experimental HttpApi workspace routes.
+- [Altimate AI Chat Completions API](https://apis.io/apis/altimate-ai/altimate-ai-chat-completions-api/) — The Chat Completions API from Altimate AI, for chat completions.
+- [Altimate AI Datastore API](https://apis.io/apis/altimate-ai/altimate-ai-datastore-api/) — The Datastore API from Altimate AI, for datastore.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Altimate Ai Webhooks](https://apis.io/asyncapis/altimate-ai/altimate-ai-webhooks/)
 
 #### MCP servers (1)
 
@@ -218,15 +251,24 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Altimate AI Agentic Access](https://apis.io/agentic-access/altimate-ai/altimate-ai-agentic-access/)
 
-#### JSON Schema (173)
+#### JSON Schema (281)
 
 The data models the API reads and writes.
 
 - [AccessRuleOptionsResponse](https://apis.io/schemas/altimate-ai/altimate-ai-access-rule-options-response/)
 - [ActiveContractsResponse](https://apis.io/schemas/altimate-ai/altimate-ai-active-contracts-response/)
+- [AddEmailDomainRequest](https://apis.io/schemas/altimate-ai/altimate-ai-add-email-domain-request/)
+- [AddMemoryRequest](https://apis.io/schemas/altimate-ai/altimate-ai-add-memory-request/)
+- [AddPreconfiguredNotebookRequest](https://apis.io/schemas/altimate-ai/altimate-ai-add-preconfigured-notebook-request/)
+- [AddQueryTagRequest](https://apis.io/schemas/altimate-ai/altimate-ai-add-query-tag-request/)
+- [AddUpdateNotebookRequest](https://apis.io/schemas/altimate-ai/altimate-ai-add-update-notebook-request/)
 - [AIServiceBreakdownResponse](https://apis.io/schemas/altimate-ai/altimate-ai-aiservice-breakdown-response/)
 - [AIServiceGraphResponse](https://apis.io/schemas/altimate-ai/altimate-ai-aiservice-graph-response/)
 - [AIServiceUsageResponse](https://apis.io/schemas/altimate-ai/altimate-ai-aiservice-usage-response/)
+- [AllNotebookResponse](https://apis.io/schemas/altimate-ai/altimate-ai-all-notebook-response/)
+- [AllPlansResponse](https://apis.io/schemas/altimate-ai/altimate-ai-all-plans-response/)
+- [AllPreconfiguredNotebookResponse](https://apis.io/schemas/altimate-ai/altimate-ai-all-preconfigured-notebook-response/)
+- [AnalyticsHistoryResponse](https://apis.io/schemas/altimate-ai/altimate-ai-analytics-history-response/)
 - [ContractFetchResponse](https://apis.io/schemas/altimate-ai/altimate-ai-app-schemas-contracts-contract-fetch-response/)
 - [PlansResponse](https://apis.io/schemas/altimate-ai/altimate-ai-app-schemas-credits-plans-response/)
 - [OversizedClustersResponse](https://apis.io/schemas/altimate-ai/altimate-ai-app-schemas-databricks-opportunities-oversized-clusters-response/)
@@ -238,16 +280,7 @@ The data models the API reads and writes.
 - [AutoTuneStatusResponse](https://apis.io/schemas/altimate-ai/altimate-ai-auto-tune-status-response/)
 - [AutonomousSavingsResponse](https://apis.io/schemas/altimate-ai/altimate-ai-autonomous-savings-response/)
 - [BIDashboardItem](https://apis.io/schemas/altimate-ai/altimate-ai-bidashboard-item/)
-- [BIUserReportItem](https://apis.io/schemas/altimate-ai/altimate-ai-biuser-report-item/)
-- [CacheOverviewResponse](https://apis.io/schemas/altimate-ai/altimate-ai-cache-overview-response/)
-- [ChatRequest](https://apis.io/schemas/altimate-ai/altimate-ai-chat-request/)
-- [CloudCostProjectionRow](https://apis.io/schemas/altimate-ai/altimate-ai-cloud-cost-projection-row/)
-- [ClusterAutoTuneToggleRequest](https://apis.io/schemas/altimate-ai/altimate-ai-cluster-auto-tune-toggle-request/)
-- [ClusterCostResponse](https://apis.io/schemas/altimate-ai/altimate-ai-cluster-cost-response/)
-- [ClusterDetail](https://apis.io/schemas/altimate-ai/altimate-ai-cluster-detail/)
-- [ClustersCostTrendsResponse](https://apis.io/schemas/altimate-ai/altimate-ai-clusters-cost-trends-response/)
-- [CompanyCreateIn](https://apis.io/schemas/altimate-ai/altimate-ai-company-create-in/)
-- …and 148 more published on APIs.io
+- …and 256 more published on APIs.io
 
 #### JSON-LD (1)
 
